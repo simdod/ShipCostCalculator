@@ -52,9 +52,8 @@ public class ShipCostCalculator
         }
         else
         {
-            String trash = in.next
+            String trash = in.nextLine();
+            System.out.println("Invalid input: " + trash);
         }
-
-
     }
 }
